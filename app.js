@@ -1,7 +1,11 @@
 /* SHAREBOX frontend. Set the deployed Apps Script web-app URL below. */
-const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbyaLY6IHZ8yDI4dOztEfIrK_4DKj-2eM6GNEQLFW5AwX-BOHCUZI1eHBme63wCLm9wvcg/exec';
+const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxTbdZJ5n0LmdQuA1oLL9SeNeLDXw4uQF7AlfcwZ_5NYKslJxypAhw8g2pIbSeFNWns5A/exec';
 
-const sampleItems = [];
+const sampleItems = [
+  {name:'Contoh Buku Referensi',category:'Buku',description:'Contoh tampilan katalog. Ganti dengan data barang dari Google Sheets.',condition:'Baik',photoUrl:'',status:'Tersedia'},
+  {name:'Contoh Alat Tulis',category:'Alat tulis',description:'Barang contoh untuk melihat tampilan kartu katalog.',condition:'Sangat baik',photoUrl:'',status:'Tersedia'},
+  {name:'Contoh Kalkulator',category:'Alat praktikum',description:'Hapus data contoh setelah katalog Google Sheets terhubung.',condition:'Cukup, masih berfungsi',photoUrl:'',status:'Tersedia'}
+];
 
 const grid = document.getElementById('catalog-grid');
 const searchInput = document.getElementById('search-input');
